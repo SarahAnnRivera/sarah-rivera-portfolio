@@ -15,18 +15,18 @@ function Footer() {
 
         <div className="footer__links">
            <a
-  href="/Sarah_Rivera_Resume_2026.pdf"
+  href="/Sarah_Rivera_Balcazar_Solutions_Manager.pdf"
   target="_blank"
   rel="noopener noreferrer"
 >
   Resume
 </a>
 
-          <a href="https://github.com/YOURUSERNAME" target="_blank">
+          <a href="https://github.com/SarahAnnRivera" target="_blank">
             GitHub
           </a>
 
-          <a href="https://www.linkedin.com/in/YOURPROFILE" target="_blank">
+          <a href="https://www.linkedin.com/in/sarah-rivera-balcazar-b8a4a6434/" target="_blank">
             LinkedIn
           </a>
         </div>

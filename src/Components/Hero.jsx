@@ -14,23 +14,27 @@ function Hero() {
     </h1>
     </div>
 
-    <div className="hero__message">
-    <p className="hero__line hero__line--2">
-      I'm a <span className="hero__role">Frontend Developer</span>
-    </p>
+    
+<div className="hero__message">
+  <p className="hero__line hero__line--2">
+    I'm a <span className="hero__role">Solutions Manager</span>
+  </p>
 
-    <p className="hero__line hero__line--3">
-      focused on clean user experiences,
-    </p>
+  <p className="hero__line hero__line--3">
+    bridging business strategy,
+  </p>
 
-    <p className="hero__line hero__line--4">
-      elevated design, and thoughtful functionality.
-    </p>
+  <p className="hero__line hero__line--4">
+    technology, and client experience.
+  </p>
 
-    <button className="hero__line hero__line--5 hero__connect hero__link"
-    onClick={() => setIsContactOpen(true)}>
-  Let&apos;s connect
-</button>
+  <button
+    className="hero__line hero__line--5 hero__connect hero__link"
+    onClick={() => setIsContactOpen(true)}
+  >
+    Let's connect
+  </button>
+
 <ContactModal
   isOpen={isContactOpen}
   onClose={() => setIsContactOpen(false)}
