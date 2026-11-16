@@ -22,7 +22,7 @@ function Nav() {
         </li>
         <li>
     <a
-  href="/Sarah_Rivera_Balcazar_Solutions_Manager.pdf"
+  href="/Sarah_Rivera_Balcazar_Resume_2026.pdf"
   target="_blank"
   rel="noopener noreferrer"
 >
