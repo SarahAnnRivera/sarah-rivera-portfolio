@@ -2,7 +2,7 @@ import "./Projects.css";
 import Reveal from "./Reveal";
 import Compass from "./Compass";
 import formaImage from "../assets/forma.png";
-import vidaraImage from "../assets/vidarai.png";
+import vidaraImage from "../assets/vidara.png";
 import unsealedImage from "../assets/unsealed.png";
 
 function Projects() {
