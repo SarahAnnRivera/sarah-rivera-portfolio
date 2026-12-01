@@ -1,29 +1,29 @@
 import "./Projects.css";
 import Reveal from "./Reveal";
 import Compass from "./Compass";
-import netflixImage from "../assets/netflix-clone.png";
-import SkintristicImage from "../assets/Skintristic.png";
+import formaImage from "../assets/forma.png";
+import vidaraImage from "../assets/vidarai.png";
 import unsealedImage from "../assets/unsealed.png";
 
 function Projects() {
   const projects = [
      {
-      title: "Skintristic",
-      stack: "Next.js • TypeScript • Tailwind CSS • REST API • Base64 • LocalStorage",
+      title: "Vidara",
+      stack: "React • TypeScript • Vite • React Router",
       description:
-        "Developed a responsive AI-powered skin analysis experience featuring image upload and webcam capture, API-driven analysis, dynamic results, and interactive demographic insights.",
-      image: SkintristicImage,
-      live: "https://skintristic.vercel.app/",
-      github: "https://github.com/SarahAnnRivera/skintristic.git",
+        "A curated luxury home furnishings platform built with scalable product architecture, dynamic collections, editorial product displays, and affiliate commerce integration.",
+      image: vidaraImage,
+      live: "https://vidarahome.com/",
+      github: "https://github.com/SarahAnnRivera/vidara.git",
     },
     {
-      title: "Netflix Clone",
-      stack: "React • JavaScript • Firebase • REST API",
+      title: "Forma",
+      stack: "React • TypeScript • Vite • React Router",
       description:
-        "A responsive streaming-inspired application with authentication, search, dynamic movie details, and trailer integration.",
-      image: netflixImage,
-      live: "https://netflix-clone-sarahr.vercel.app/",
-      github: "https://github.com/SarahAnnRivera/Netflix-Clone.git",
+        "A luxury wellness storefront featuring dynamic product routing, curated collections, reusable product components, and direct-to-manufacturer affiliate purchasing.",
+      image: formaImage,
+      live: "https://www.formaprivatewellness.com/",
+      github: "https://github.com/SarahAnnRivera/forma-wellness.git",
     },
     {
       title: "Unsealed",
